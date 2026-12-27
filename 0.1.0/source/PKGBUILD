@@ -1,0 +1,31 @@
+# Maintainer: local user package
+pkgname=waywallen-caelestia-sync
+pkgver=0.1.0
+pkgrel=1
+pkgdesc='External user service to sync Waywallen Wallpaper Engine previews with Caelestia dynamic colors'
+arch=('any')
+url='https://github.com/waywallen/waywallen'
+license=('MIT')
+depends=('python')
+optdepends=(
+  'caelestia: dynamic color scheme engine (must be installed separately)'
+  'waywallen: wallpaper manager (must be installed separately)'
+)
+source=('file://sync.py' 'file://waywallen-caelestia-sync-v2.service' 'file://README.md' 'file://LICENSE')
+sha256sums=(
+  '8408965812234e42ec647e182fbbad393d91b2cb45bf8a66491c04406811f761'
+  '081abef4f2a307372abba53e1913b491958d9a3d6b97659548d2ee2961804695'
+  '8a76174696419e7400bed1871a3721df1ae6bd59c6cca00a2208bfadc0a47e6a'
+  'c7a752a89b37ab975c5ad8c1165c067a40be22d1babd75d60d3a72c040ad69b7'
+)
+
+package() {
+  install -Dm755 "$srcdir/sync.py" \
+    "$pkgdir/usr/lib/waywallen-caelestia-sync/sync.py"
+  install -Dm644 "$srcdir/waywallen-caelestia-sync-v2.service" \
+    "$pkgdir/usr/lib/systemd/user/waywallen-caelestia-sync-v2.service"
+  install -Dm644 "$srcdir/README.md" \
+    "$pkgdir/usr/share/doc/waywallen-caelestia-sync/README.md"
+  install -Dm644 "$srcdir/LICENSE" \
+    "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+}

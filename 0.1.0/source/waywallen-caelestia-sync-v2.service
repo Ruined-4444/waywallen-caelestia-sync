@@ -1,0 +1,14 @@
+[Unit]
+Description=Waywallen to Caelestia Dynamic Theme Sync (managed package)
+Documentation=https://github.com/waywallen/waywallen
+
+[Service]
+Type=simple
+Environment=PYTHONUNBUFFERED=1
+Environment=WWCS_INTERVAL=3
+ExecStart=/usr/bin/python /usr/lib/waywallen-caelestia-sync/sync.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

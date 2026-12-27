@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Arch Linux / makepkg
+src/
+pkg/
+*.pkg.tar.zst
+*.sig
+
+# Logs y temporales
+*.log
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentación interna no publicada
+0.0.0/
+
+# Copias de seguridad locales
+*.bak

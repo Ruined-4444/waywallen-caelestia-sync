@@ -1,0 +1,20 @@
+pkgbase = waywallen-caelestia-sync
+	pkgdesc = External user service to sync Waywallen Wallpaper Engine previews with Caelestia dynamic colors
+	pkgver = 0.1.0
+	pkgrel = 1
+	url = https://github.com/waywallen/waywallen
+	arch = any
+	license = MIT
+	depends = python
+	optdepends = caelestia: dynamic color scheme engine (must be installed separately)
+	optdepends = waywallen: wallpaper manager (must be installed separately)
+	source = sync.py
+	sha256sums = 8408965812234e42ec647e182fbbad393d91b2cb45bf8a66491c04406811f761
+	source = waywallen-caelestia-sync-v2.service
+	sha256sums = 081abef4f2a307372abba53e1913b491958d9a3d6b97659548d2ee2961804695
+	source = README.md
+	sha256sums = 8a76174696419e7400bed1871a3721df1ae6bd59c6cca00a2208bfadc0a47e6a
+	source = LICENSE
+	sha256sums = c7a752a89b37ab975c5ad8c1165c067a40be22d1babd75d60d3a72c040ad69b7
+
+pkgname = waywallen-caelestia-sync
