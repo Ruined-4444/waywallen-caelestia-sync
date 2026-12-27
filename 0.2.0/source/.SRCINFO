@@ -1,0 +1,20 @@
+pkgbase = waywallen-caelestia-sync
+\tpkgdesc = External user service to sync Waywallen Wallpaper Engine previews with Caelestia dynamic colors
+\tpkgver = 0.2.0
+\tpkgrel = 1
+\turl = https://github.com/waywallen/waywallen
+\tarch = any
+\tlicense = MIT
+\tdepends = python
+\toptdepends = caelestia: dynamic color scheme engine (must be installed separately)
+\toptdepends = waywallen: wallpaper manager (must be installed separately)
+\tsource = sync.py
+\tsha256sums = 070fa1176e5874c22a98d246c496f927d6931e3a765f0ada0849b1d7d639c4d8
+\tsource = waywallen-caelestia-sync-v2.service
+\tsha256sums = 081abef4f2a307372abba53e1913b491958d9a3d6b97659548d2ee2961804695
+\tsource = README.md
+\tsha256sums = 4900dcdb4743be9ac4e2e356c2a3a3cbb4a11f56fffa09e1a6d3d6cfdb145d0a
+\tsource = LICENSE
+\tsha256sums = c7a752a89b37ab975c5ad8c1165c067a40be22d1babd75d60d3a72c040ad69b7
+
+pkgname = waywallen-caelestia-sync
